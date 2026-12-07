@@ -3,6 +3,13 @@
     "sconlab_wgd": {
       "type": "http",
       "url": "https://smart-con-lab.com/wgd-mcp/mcp"
+    },
+    "sconlab_glass_review": {
+      "type": "http",
+      "url": "https://smart-con-lab.com/api/glass-review/mcp",
+      "oauth": {
+        "client_id": "sconlab-glass-codex"
+      }
     }
   }
 }
