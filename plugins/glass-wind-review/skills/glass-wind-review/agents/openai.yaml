@@ -1,0 +1,11 @@
+interface:
+  display_name: "유리 내풍압 검토"
+  short_description: "확인한 유리판 치수·풍압으로 스콘랩 WGD 강도·처짐을 계산합니다"
+  default_prompt: "Use $glass-wind-review to check what is confirmed, then calculate signed wind cases through the SCONLAB WGD MCP without installing anything locally."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "sconlab_wgd"
+      description: "SCONLAB WGD calculation-only MCP; no OAuth"
+      transport: "streamable_http"
+      url: "https://smart-con-lab.com/wgd-mcp/mcp"

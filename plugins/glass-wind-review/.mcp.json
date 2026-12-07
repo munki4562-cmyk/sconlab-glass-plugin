@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "sconlab_wgd": {
+      "type": "http",
+      "url": "https://smart-con-lab.com/wgd-mcp/mcp"
+    }
+  }
+}

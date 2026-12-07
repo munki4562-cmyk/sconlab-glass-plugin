@@ -1,0 +1,20 @@
+{
+  "name": "sconlab-glass",
+  "interface": {
+    "displayName": "SCONLAB 유리 검토"
+  },
+  "plugins": [
+    {
+      "name": "glass-wind-review",
+      "source": {
+        "source": "local",
+        "path": "./plugins/glass-wind-review"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
