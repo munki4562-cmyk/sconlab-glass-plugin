@@ -9,7 +9,7 @@ Codex에서 유리 내풍압 검토를 하게 해 주는 플러그인입니다. 
 | 파일 | 역할 |
 |---|---|
 | `.codex-plugin/plugin.json` | 플러그인 이름·설명·시작 예시 |
-| `.mcp.json` | 스콘랩 WGD 계산 서버 주소 (`https://smart-con-lab.com/wgd-mcp/mcp`, 로그인 없음, 계산만) |
+| `.mcp.json` | 스콘랩 WGD 계산 서버 주소 (`https://smart-con-lab.com/wgd-mcp/mcp`, 스콘랩 로그인(client_id `sconlab-glass-codex`, WGD 권한), 계산만) |
 | `skills/glass-wind-review/SKILL.md` | Codex가 따를 작업 순서와 금지 사항 |
 
 ## 설치
