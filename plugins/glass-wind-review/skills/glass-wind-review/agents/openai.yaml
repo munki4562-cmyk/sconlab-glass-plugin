@@ -6,6 +6,6 @@ dependencies:
   tools:
     - type: "mcp"
       value: "sconlab_wgd"
-      description: "SCONLAB WGD calculation-only MCP; no OAuth"
+      description: "SCONLAB WGD calculation-only MCP; SCONLAB OAuth (client_id sconlab-glass-codex)"
       transport: "streamable_http"
       url: "https://smart-con-lab.com/wgd-mcp/mcp"

@@ -18,7 +18,7 @@ description: 유리 내풍압 검토를 스콘랩 서버로 수행한다. 확인
 
 ## 지금 할 수 있는 일: 확인된 값으로 WGD 계산
 
-연결 도구: `sconlab_wgd` MCP (`wgd_get_capabilities`, `wgd_validate_input`, `wgd_calculate`, `wgd_calculate_batch`). 로그인 없이 계산만 한다. 파일을 받거나 저장하지 않는다.
+연결 도구: `sconlab_wgd` MCP (`wgd_get_capabilities`, `wgd_validate_input`, `wgd_calculate`, `wgd_calculate_batch`). 스콘랩 로그인(유리 검토 MCP와 같은 로그인, WGD 권한)이 필요하며 계산만 한다. 파일을 받거나 저장하지 않는다.
 
 1. 처음에 `wgd_get_capabilities`로 지원 모드·단위·범위·입력 예시를 확인한다. 기억에 의존해 입력 형식을 만들지 않는다.
 2. 사용자에게 받은 값을 표로 정리하고, 각 값이 **도면에서 확인 / 사용자 결정 / 추정 / 미확인** 중 무엇인지 표시한다.
