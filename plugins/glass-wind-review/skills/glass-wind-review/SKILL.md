@@ -9,7 +9,7 @@ description: 유리 내풍압 검토를 스콘랩 서버로 수행한다. 확인
 
 ## 하지 않는 것
 
-- `pip`, `uv`, `npm`, `winget`, PowerShell 설치 스크립트, git clone 등 **설치·내려받기를 하지 않는다.** 필요한 계산은 연결된 MCP 도구로만 한다.
+- `pip`, `uv`, `npm`, `winget`, PowerShell 설치 스크립트, git clone 등 **설치·내려받기를 하지 않는다.** 필요한 계산은 연결된 MCP 도구로만 한다. 예외는 아래 'DWG 도면이 들어왔을 때'의 ODA File Converter 하나이며, 그것도 사용자 허락 없이는 설치하지 않는다.
 - 도면 원본을 고치거나 옮기거나 지우지 않는다.
 - 회사 도면·검토서를 스콘랩 서버 밖(다른 웹사이트, 개인 클라우드, 메일)으로 보내지 않는다.
 - 사용자 대신 "확인함·승인함"을 만들어 내지 않는다. 모르는 값은 `미확인`으로 둔다.
@@ -31,6 +31,23 @@ description: 유리 내풍압 검토를 스콘랩 서버로 수행한다. 확인
 5. 여러 판은 `wgd_calculate_batch`(한 번에 최대 8건)로 나눠 보낸다. 계산 전에 `wgd_validate_input`으로 입력을 확인한다.
 6. 결과표에는 판 ID, 구성 `(외부)/(내부)`, 치수, 지지, 풍압(부호 포함), 강도 결과, 처짐 결과, 허용값, 계산 모드·엔진 버전, 실패·범위 밖 사유를 넣는다. 실패·누락·범위 밖은 적합으로 세지 않는다.
 7. NG가 나오면 대안은 "제안"으로 따로 적는다. 다시 계산하기 전에는 대안을 적합이라고 쓰지 않는다. 기존 사양을 낮추지 않는다.
+
+## DWG 도면이 들어왔을 때
+
+DWG는 서버에서 변환하지 않는다. 사용자 PC에 ODA File Converter(무료, 선택 설치)가 있을 때만 같은 PC 안에서 DXF로 바꿔 읽는다.
+
+1. **ODA File Converter가 있는지 찾는다.** 실행 파일 `ODAFileConverter.exe`(macOS는 `ODAFileConverter.app`)를 아래 순서로 본다. 찾기만 하고 아무것도 설치하지 않는다.
+   - Windows 기본 설치 경로: `C:\Program Files\ODA\ODAFileConverter*\ODAFileConverter.exe` (버전 번호가 붙은 폴더일 수 있으므로 `C:\Program Files\ODA\` 아래를 찾는다)
+   - PATH: Windows는 `where ODAFileConverter`, macOS·Linux는 `command -v ODAFileConverter`
+   - macOS: `/Applications/ODAFileConverter.app`
+2. **있으면 DXF로 바꿔서 계속한다.**
+   - 원본 DWG는 고치거나 옮기지 않는다. 변환 결과는 원본 옆의 새 폴더(예: `DXF변환`)에 둔다.
+   - 명령 예(Windows): `"<찾은 경로>\ODAFileConverter.exe" "<DWG가 있는 폴더>" "<출력 폴더>" ACAD2018 DXF 0 1 "*.dwg"` (입력 폴더, 출력 폴더, 출력 버전, 출력 형식 DXF, 하위 폴더 안 함, 검사·복구 함, 대상 파일). 실패하면 오류 내용을 사용자에게 보여 주고 PDF를 요청한다.
+   - 변환한 DXF에서 읽은 값도 위 표의 '도면에서 확인 / 추정 / 미확인' 구분을 그대로 따른다.
+3. **없으면 사용자에게 묻는다:** "ODA File Converter(무료)를 설치하시겠어요, 아니면 도면을 PDF로 주시겠어요?"
+   - 설치를 고르면 공식 내려받기 페이지 https://www.opendesign.com/guestfiles/oda_file_converter 를 안내하고 사용자가 직접 설치하게 한다. 설치가 끝났다고 하면 1단계부터 다시 찾는다.
+   - PDF를 고르면 PDF로 계속한다.
+4. **사용자 허락 없이 설치 명령을 실행하지 않는다.** `winget`, `msiexec`, 설치 파일 내려받기·실행을 스스로 하지 않는다. 사용자가 대신 설치해 달라고 분명히 말한 경우에만, 공식 페이지의 Windows용 설치 파일로 진행하고 무엇을 실행하는지 먼저 보여 준다.
 
 ## 준비 중: 도면부터 맡기는 서버 검토
 
