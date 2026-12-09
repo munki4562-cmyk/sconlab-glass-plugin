@@ -16,6 +16,13 @@ Codex에서 유리 내풍압 검토를 하게 해 주는 플러그인입니다. 
 
 저장소 맨 앞의 [설치 안내](../../README.md)를 따릅니다.
 
+### DWG 도면을 쓰려면 (선택)
+
+DWG 도면은 PC에 **ODA File Converter**(무료)가 있으면 Codex가 같은 PC 안에서 DXF로 바꿔 읽습니다. 설치는 권장이지만 선택이며, 설치하지 않으면 PDF나 DXF로 주면 됩니다. 도면을 서버로 보내 변환하지 않습니다.
+
+- 공식 내려받기: https://www.opendesign.com/guestfiles/oda_file_converter
+- 설치되지 않은 PC에서 DWG를 주면 Codex가 "ODA를 설치하시겠어요, PDF로 주시겠어요?"라고 묻고, 허락 없이 설치하지 않습니다.
+
 ## 써 보기
 
 - "유리 내풍압 검토 시작해 줘. 먼저 무엇이 필요한지 알려 줘."
