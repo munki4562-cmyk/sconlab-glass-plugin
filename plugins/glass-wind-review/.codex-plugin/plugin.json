@@ -14,7 +14,6 @@
     "longDescription": "도면에서 확인한 유리판 치수·구성·지지조건과 설계풍압을 받아 스콘랩 서버의 WGD로 정압·부압 강도와 처짐을 계산합니다. 직원 PC에는 프로그램을 설치하지 않습니다. 결과는 계산값이며 설계 승인이 아닙니다. 도면 판독부터 결과 화면까지 맡기는 서버 검토는 서버 연결이 준비되면 같은 플러그인으로 열립니다.",
     "developerName": "SCONLAB",
     "category": "Productivity",
-    "brandColor": "#b0442c",
     "composerIcon": "./assets/icon.png",
     "logo": "./assets/icon.png",
     "capabilities": [],
