@@ -22,3 +22,7 @@ Codex에서 유리 내풍압 검토를 하게 해 주는 플러그인입니다. 
 - "외부 5mm+내부 5mm 복층유리, 1200x1500, 4변 지지, 정압 2.1kPa·부압 -2.6kPa로 강도와 처짐 계산해 줘."
 
 결과는 계산값이며 설계 승인이 아닙니다. 담당 검토자가 확인한 뒤 사용합니다.
+
+## 아이콘 출처
+
+`assets/icon.svg`·`icon.png`는 [Lucide](https://lucide.dev) 아이콘 디자인 규칙(24 격자, 선 2, 둥근 끝)을 따라 새로 그렸고, 화살표 모양은 Lucide `arrow-right`를 참고했습니다. Lucide는 ISC 라이선스입니다(https://lucide.dev/license).
