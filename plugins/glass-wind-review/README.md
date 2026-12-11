@@ -1,15 +1,15 @@
-# 유리 내풍압 검토 — Codex 플러그인 (초안 0.1.1)
+# 유리 내풍압 검토 — Codex 플러그인 (0.2.0)
 
 Codex에서 유리 내풍압 검토를 하게 해 주는 플러그인입니다. 계산은 스콘랩 서버가 하고, **직원 PC에는 프로그램을 설치하지 않습니다.** 플러그인은 작업 안내(스킬)와 스콘랩 서버 연결 주소만 담고 있습니다. 비밀값은 들어 있지 않습니다.
 
-> 초안입니다. 지금은 **확인된 유리판 값으로 WGD 계산**만 됩니다. 도면을 올려 서버가 판독까지 하는 기능은 서버 쪽 연결이 준비된 뒤 추가됩니다.
+> 확인된 유리판 값으로 하는 **WGD 계산**과, 도면을 올려 서버가 판독·질문·계산까지 하는 **서버 검토**를 모두 이 플러그인에서 합니다. 스콘랩 웹사이트에는 WGD·유리 검토 화면이 없습니다(2026-12-11부터 플러그인 전용). 관리자 화면의 **플러그인 › WGD 내풍압 플러그인** 권한이 필요합니다.
 
 ## 들어 있는 것
 
 | 파일 | 역할 |
 |---|---|
 | `.codex-plugin/plugin.json` | 플러그인 이름·설명·시작 예시 |
-| `.mcp.json` | 스콘랩 WGD 계산 서버 주소 (`https://smart-con-lab.com/wgd-mcp/mcp`, 스콘랩 로그인(client_id `sconlab-glass-codex`, WGD 권한), 계산만) |
+| `.mcp.json` | 스콘랩 서버 연결 두 개. WGD 계산 `https://smart-con-lab.com/wgd-mcp/mcp`(계산만)과 유리 검토 `https://smart-con-lab.com/api/glass-review/mcp`(작업·업로드·질문·결과). 둘 다 스콘랩 로그인(client_id `sconlab-glass-codex`, WGD 내풍압 플러그인 권한) |
 | `skills/glass-wind-review/SKILL.md` | Codex가 따를 작업 순서와 금지 사항 |
 
 ## 설치
